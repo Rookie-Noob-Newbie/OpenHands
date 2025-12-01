@@ -84,12 +84,12 @@ def start_file_viewer_server(port: int) -> tuple[str, threading.Thread]:
     """
     # Save the server URL to a file
     server_url = f'http://localhost:{port}'
-    port_path = '/tmp/oh-server-url'
+    port_path = '/data/yxhuang/tmp/oh-server-url'
     os.makedirs(os.path.dirname(port_path), exist_ok=True)
     with open(port_path, 'w') as f:
         f.write(server_url)
 
-    logger.info(f'File viewer server URL saved to /tmp/oh-server-url: {server_url}')
+    logger.info(f'File viewer server URL saved to /data/yxhuang/tmp/oh-server-url: {server_url}')
     logger.info(f'Starting file viewer server on port {port}')
 
     app = create_app()

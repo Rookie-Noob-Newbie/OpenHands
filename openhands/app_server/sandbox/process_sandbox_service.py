@@ -392,7 +392,7 @@ class ProcessSandboxServiceInjector(SandboxServiceInjector):
     """Dependency injector for process sandbox services."""
 
     base_working_dir: str = Field(
-        default='/tmp/openhands-sandboxes',
+        default='/data/yxhuang/tmp/openhands-sandboxes',
         description='Base directory for sandbox working directories',
     )
     base_port: int = Field(

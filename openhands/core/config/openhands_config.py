@@ -45,7 +45,7 @@ class OpenHandsConfig(BaseModel):
         workspace_mount_path (deprecated): Path to mount the workspace. Defaults to `workspace_base`.
         workspace_mount_path_in_sandbox (deprecated): Path to mount the workspace in sandbox. Defaults to `/workspace`.
         workspace_mount_rewrite (deprecated): Path to rewrite the workspace mount path.
-        cache_dir: Path to cache directory. Defaults to `/tmp/cache`.
+        cache_dir: Path to cache directory. Defaults to `/data/yxhuang/tmp/cache`.
         run_as_openhands: Whether to run as openhands.
         max_iterations: Maximum number of iterations allowed.
         max_budget_per_task: Maximum budget per task, agent stops if exceeded.
@@ -93,7 +93,7 @@ class OpenHandsConfig(BaseModel):
     workspace_mount_rewrite: str | None = Field(default=None)
     # End of deprecated parameters
 
-    cache_dir: str = Field(default='/tmp/cache')
+    cache_dir: str = Field(default='/data/yxhuang/tmp/cache')
     run_as_openhands: bool = Field(default=True)
     max_iterations: int = Field(default=OH_MAX_ITERATIONS)
     max_budget_per_task: float | None = Field(default=None)

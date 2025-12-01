@@ -141,7 +141,7 @@ class DockerRuntimeBuilder(RuntimeBuilder):
         if platform:
             buildx_cmd.append(f'--platform={platform}')
 
-        cache_dir = '/tmp/.buildx-cache'
+        cache_dir = '/data/yxhuang/tmp/.buildx-cache'
         if use_local_cache and self._is_cache_usable(cache_dir):
             buildx_cmd.extend(
                 [
