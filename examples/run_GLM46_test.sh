@@ -1,6 +1,6 @@
 
 cd ..
-export ITERATIVE_EVAL_MODE=true
+export ITERATIVE_EVAL_MODE=false
 
 # 使用 GLM-4.6 作为 LLM，在 swe-bench-Verified 上 rollout 500 个实例
 bash /data/yxhuang/OpenHands_copy/evaluation/benchmarks/swe_bench/scripts/run_infer.sh \
@@ -9,6 +9,6 @@ bash /data/yxhuang/OpenHands_copy/evaluation/benchmarks/swe_bench/scripts/run_in
   CodeActAgent \
   500 \
   100 \
-  64 \
+  24 \
   princeton-nlp/SWE-bench_Verified \
   test
